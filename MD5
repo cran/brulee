@@ -1,7 +1,7 @@
-fd394cab2672d8fc9c24c6a2a8ce3e02 *DESCRIPTION
+41845078897d8b215b85b4ad8ed0af2e *DESCRIPTION
 c26635354452784bb2d53caf3a579c3c *LICENSE
 6bb64384c2b0525c5ca42ca54c226be8 *NAMESPACE
-a187a60ca015a1065bc2a78bcc4cc1fa *NEWS.md
+77e24d43b549d889be1362b1d90b93f8 *NEWS.md
 652502eaf9c85e8320ff2d56af52f58a *R/0_utils.R
 45902ac4b3e3d08ef0cd6bf10b251076 *R/aaa.R
 6d55939caf80cc3a73fcb9bac30fcb87 *R/activation.R
@@ -12,7 +12,7 @@ a187a60ca015a1065bc2a78bcc4cc1fa *NEWS.md
 21a9863d7b4b41d03f8926a7bb34b47a *R/brulee-package.R
 64f651376ce66131ab2fa2501b041767 *R/checks.R
 8bfe0ecc6a6d8475b088188873302644 *R/chronos2-fit.R
-ab20ff7bfb1432bf43b953ca22119540 *R/chronos2-misc.R
+52a610af6f4b684485a15af09b2045e0 *R/chronos2-misc.R
 4e780cf9f3fc394cb1a95d3e089346f4 *R/chronos2-predict.R
 a2fe1fb4267053eb12a2991fa2cc536f *R/coef.R
 b5bd8d3c392927103dc30fa9695ba6f6 *R/convert_data.R
@@ -32,10 +32,10 @@ e82c3cf91905f847a7a68643b623880d *R/resnet-fit.R
 dbf965b7e997029ec92ae8bd5bd68cf3 *R/resnet-predict.R
 81d6bf69975aa29edd128af0027238f1 *R/rln-fit.R
 9d05586ff6ce99a6d53607a5a13bcb4a *R/rln-predict.R
-48a55c8a42b7f2e068f6f7541e8c4998 *R/saint-fit.R
+8300b187015941467effba625d8a5e98 *R/saint-fit.R
 e5b1fdd28d18ae24712ac39f9445b644 *R/saint-predict.R
 0ec10117b043c23c5e3b735d93e9fb58 *R/schedulers.R
-117e6d80b29d6ca284e73032364bae88 *R/summary.R
+9b324da07ab45789561684c2543a57f5 *R/summary.R
 bc8cfc6bfe251c41b3d18dc57d3c91bc *R/tabicl-attention.R
 5ec32c7a57dfa3ead3b81fd723e6531a *R/tabicl-download.R
 cb432b86876d44e3c5dbc5bc3ee6d5be *R/tabicl-embedding.R
@@ -61,8 +61,8 @@ c046728edd3e043fb60e5527112edae1 *R/tabpfn-v3_5.R
 64f8239eba5079b9051d759905ad8c46 *R/training_efficiency.R
 42596286cfb3028243d8bc21d30792f6 *R/training_loop.R
 e4ec004fa86f9eab264c56e29be3c4f9 *R/validation.R
-e51427a9468f2bd621a483e96a38707c *README.md
-76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
+0af4a5a5cb4462c0de00c5e153ba7165 *README.md
+21c9401b8c07f38d762ade4612fc4ffe *build/partial.rdb
 e52f60fd170f3c4c81bbcb30aff3c7e2 *inst/COPYRIGHTS
 f27fe664522ef105ad8fa5d39bf57e11 *inst/WORDLIST
 643f8dd492ab6bbbaa022e3a1f485790 *inst/check_stages.R
@@ -81,7 +81,7 @@ debb9e036b7cc8a7aeab8bec28549950 *man/brulee_auto_int.Rd
 ab696cfcacd66b18ab406887691da4da *man/brulee_multinomial_reg.Rd
 f34825cd5b86861afa02c6e280d6fdbc *man/brulee_resnet.Rd
 63e5eb80b4b40b8659c24373d067404f *man/brulee_rln.Rd
-1858e378995c4506d076a4f67d77d2de *man/brulee_saint.Rd
+bdf0d85b7fee506a71ad746ef17ff9fa *man/brulee_saint.Rd
 fd816c7535e8e90aef205ac91dd85867 *man/brulee_tab_icl.Rd
 6197d2eebac7768f6fd6d067a85c6e27 *man/brulee_tab_pfn.Rd
 14f0d970f1ddc2dab7f7440cdd216074 *man/figures/logo.png
@@ -121,7 +121,7 @@ a7b6335c39a945ec3cbeeeae9b463b7e *tests/testthat/_snaps/mlp-binary.md
 9e655d1bb35b8b6f7bb9e1cdb42f880a *tests/testthat/_snaps/predict-epoch.md
 6e24f58a435b594f7178f752160fd44b *tests/testthat/_snaps/pretrained-weights.md
 154d242b1d48634f398d40b68ea3291e *tests/testthat/_snaps/rln-regression.md
-24f7e30aa2d9196a126b01badfdebcd0 *tests/testthat/_snaps/saint.md
+da6a8544908daaed7efd85556f903596 *tests/testthat/_snaps/saint.md
 18b987614576a73df6ff6946a5c8b2d2 *tests/testthat/_snaps/schedulers.md
 e4d7f1fd0695b83ed7ece237ce44d226 *tests/testthat/_snaps/set-optimizer.md
 a5af739e4ae719026919c4cd227dec8c *tests/testthat/_snaps/tabicl-download.md
@@ -215,12 +215,12 @@ c135e6388533ebb835d373e5b599b68e *tests/testthat/helper-tabicl.R
 46d1c1e0974af278d8d28ef4ff185d03 *tests/testthat/setup.R
 f3b5f767de542f792c06c25bfc4c08b0 *tests/testthat/test-0_utils.R
 776056d2d31c0253cde3649caa7a4650 *tests/testthat/test-augment.R
-0e331acfbfddf6b34b4a686c6274610c *tests/testthat/test-autoint.R
+be8b4b370ac789b802528c8b4d12d1d7 *tests/testthat/test-autoint.R
 24a402aba4597a920ea85954b9767410 *tests/testthat/test-check-mixture.R
 2d60fdf71d20270d34bc880b75ff801d *tests/testthat/test-check-type.R
 1c5664bfd6a7eecb93729db2bdbae309 *tests/testthat/test-checks.R
 da27a348fa6bb42bcf0f35e45277b574 *tests/testthat/test-chronos2-fit.R
-50711fe2183a1401a3bd01450a5a1ec5 *tests/testthat/test-chronos2-misc.R
+1a2bdd7f6728bc13c14da7b8f8e1fa8a *tests/testthat/test-chronos2-misc.R
 9fbeaabdd99064043c4ef39b29c9c727 *tests/testthat/test-chronos2-predict.R
 b16a5117358014cc8589ca3afa0938da *tests/testthat/test-class-weight.R
 8fcc32d0b73f90e1d93994b2015fd16b *tests/testthat/test-device-support.R
@@ -240,7 +240,7 @@ d4210e5a5a15c62eedab44aa7998a3c7 *tests/testthat/test-resnet-binary.R
 5c7dc6ca78c98adef8c416dc89fd3c2c *tests/testthat/test-resnet-multinomial.R
 a7ed64f522024e02212d6084d257bcea *tests/testthat/test-resnet-regression.R
 4882892bee4c0c786e0f2a1cdf640688 *tests/testthat/test-rln-regression.R
-91605365a6a68435a2520846dec91202 *tests/testthat/test-saint.R
+d4fe122b960bd1420bcdeead91eb3018 *tests/testthat/test-saint.R
 05e8009bc96d1cb0bbc68d98be20c96b *tests/testthat/test-schedulers.R
 6d36bd1efc5eea4396c8c15c00eb04d6 *tests/testthat/test-set-optimizer.R
 d49b807d6fe2bd863c6f89cf86a3507f *tests/testthat/test-tabicl-attention.R
